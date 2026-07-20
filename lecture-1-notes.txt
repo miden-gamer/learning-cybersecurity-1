@@ -1,0 +1,89 @@
+Introduction To Cybersecurity (Protecting Digital Assets in the Modern World)
+
+
+---
+
+Definition Of Cybersecurity
+
+From "Cisco" : Protecting systems, networks, and programs from digital attacks aimed at accessing, changing or destroying sensitive information.
+From "IBM" : Protecting people, systems and data from cyberattacks by using various technologies, processes and policies.
+From "EC-Council" : Implementing tools, processes and technology to protect computers, networks, electronic devices, system and data.
+From "NIST" : Process of protecting information by preventing, detecting and responding to attacks through technologies, processes and practices.
+
+---
+
+
+
+---
+
+Core Components of Cybersecurity
+
+1. People -> Security professionals, trained employees, stakeholders with security awareness.
+2. Processes -> Policies, procedures, frameworks and best practices for security management.
+3. Technology -> Tools, software, hardware and security solutions for protection. (Tools like, Slunk, Sentinel, Curida and others comes under 'Technology').
+
+---
+
+
+
+---
+
+Importance and Scope
+
+- Scope
+
+1. Devices -> Computers, mobile phones, IoT devices and all connected hardware endpoints.
+2. Networks -> Local networks, cloud infrastructure and communication channels.
+3. Software -> Applications, operating systems and firmware that run on devices.
+4. Data -> Information at rest, in transit and in use across all systems.
+
+- Why it matters?
+
+1. Data Protection -> Safeguards personal, financial and confidential information from unauthorized access and theft.
+2. Business Continuity -> Ensures operational resilience by defending against attacks that could halt critical services.
+3. Financial Security -> Prevents monetary losses from fraud, ransomware and recovery costs associated with breaches.
+
+---
+
+
+
+---
+
+Types of Cyberthreats
+
+1. Malware -> Malicious software designed to damage, disrupt or gain unauthorized access to computer systems.
+    . Viruses, Worms, Trojans
+    . Ransomware, Spyware, Adware
+    . Can steal data or damage systems
+
+2. Social Engineering -> Psychological manipulation to trick users into revealing sensitive information or performing actions.
+    . Email phishing, Spear phishing
+    . Pretexting, Baiting, Quid Pro Quo
+    . Exploits human trust and curiosity
+
+3. Man-in-the-Middle -> Attackers intercept communications between two parties to eavesdrop or impersonate one of them.
+    . Session hijacking, Email hijacking
+    . Wifi eavesdropping
+    . Can steal credentials and data
+
+4. Denial-of-Service -> Attacks that overwhelm systems with traffic to make them unavailable to legitimate users.
+    . DoS, DDoS (Distributed)
+    . Flood attacks, Ping of Death
+    . Causes service disruption
+
+5. Zero-Day -> Attacks targeting unknown vulnerabilities before developers can create patches.
+    . No available fixes
+    . Highly valuable to attackers
+
+6. Password -> Methods to crack or steal passwords to gain unauthorized access to systems.
+    . Brute force dictionary attacks
+    . Credential stuffing
+
+7. Ransomware -> Malicious software that encrypts files or systems demanding payment ofr decryption keys.
+    . File encryption
+    . Bitcoin ransom demands
+
+
+
+
+---
